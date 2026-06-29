@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hab Kemahiran Belajar & Inventori VAK</title>
+    <!-- Tailwind CSS untuk Rekabentuk Moden -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .scroll-mt-header { scroll-margin-top: 5rem; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Navigasi -->
+    <nav class="bg-indigo-600 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <span class="text-xl font-bold tracking-wide">💡 BijakBelajar</span>
+            <div class="flex gap-4 text-sm font-medium">
+                <a href="#inventori" class="hover:text-indigo-200 transition">Inventori Gaya Belajar</a>
+                <a href="#strategi" class="hover:text-indigo-200 transition">Strategi Subjek</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-16 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-3xl sm:text-5xl font-extrabold mb-4">Kuasai Kemahiran Belajar Anda</h1>
+            <p class="text-lg sm:text-xl text-indigo-100 mb-8">Setiap murid unik. Kenali gaya belajar dominan anda dan ketahui teknik terbaik untuk skor dalam subjek kritikal!</p>
+            <a href="#inventori" class="bg-white text-indigo-600 font-bold px-6 py-3 rounded-full shadow-lg hover:bg-indigo-50 transition inline-block">Mula Kuiz Sekarang</a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12 space-y-16">
+
+        <!-- SECTION 1: INVENTORI GAYA BELAJAR -->
+        <section id="inventori" class="scroll-mt-header bg-white rounded-2xl shadow-xl p-6 sm:p-10 border border-gray-100">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">🧠 Inventori Gaya Belajar (VAK)</h2>
+                <p class="text-gray-600">Jawab 6 soalan ringkas di bawah secara jujur untuk mengetahui sama ada anda seorang pelajar Visual, Auditori, atau Kinestetik.</p>
+            </div>
+
+            <!-- Kawasan Kuiz JAVASCRIPT -->
+            <div id="quiz-container" class="space-y-6 max-w-3xl mx-auto">
+                <!-- Soalan 1 -->
+                <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+                    <p class="font-semibold text-lg mb-3">1. Apabila anda cuba mengingati ejaan sesuatu perkataan, anda biasanya:</p>
+                    <div class="grid gap-2">
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q1" value="V" class="w-4 h-4 text-indigo-600"> Membayangkan bentuk perkataan itu di dalam minda.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q1" value="A" class="w-4 h-4 text-indigo-600"> Menyebut perkataan itu secara perlahan atau mengejarnya dalam hati.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q1" value="K" class="w-4 h-4 text-indigo-600"> Menulis perkataan itu di atas kertas untuk melihat jika ia "terasa" betul.</label>
+                    </div>
+                </div>
+
+                <!-- Soalan 2 -->
+                <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+                    <p class="font-semibold text-lg mb-3">2. Di dalam kelas, anda paling mudah faham apabila guru:</p>
+                    <div class="grid gap-2">
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q2" value="V" class="w-4 h-4 text-indigo-600"> Menulis di papan hitam, menunjukkan slaid, atau carta.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q2" value="A" class="w-4 h-4 text-indigo-600"> Bercerita, memberi penerangan lisan, atau melalui sesi soal jawab.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q2" value="K" class="w-4 h-4 text-indigo-600"> Mengajak membuat amali, eksperimen, atau aktiviti berkumpulan.</label>
+                    </div>
+                </div>
+
+                <!-- Soalan 3 -->
+                <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+                    <p class="font-semibold text-lg mb-3">3. Apabila anda membaca buku cerita atau novel, anda cenderung untuk:</p>
+                    <div class="grid gap-2">
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q3" value="V" class="w-4 h-4 text-indigo-600"> Fokus pada gambaran latar belakang dan ilustrasi dalam buku.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q3" value="A" class="w-4 h-4 text-indigo-600"> Menikmati dialog watak-watak dan "mendengar" suara mereka dalam minda.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q3" value="K" class="w-4 h-4 text-indigo-600"> Terikut-ikut emosi watak, atau bergerak-gerak (gelisah) semasa membaca.</label>
+                    </div>
+                </div>
+
+                <!-- Soalan 4 -->
+                <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+                    <p class="font-semibold text-lg mb-3">4. Apakah yang paling menganggu fokus anda ketika mengulang kaji pelajaran?</p>
+                    <div class="grid gap-2">
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q4" value="V" class="w-4 h-4 text-indigo-600"> Keadaan bilik yang bersepah atau pergerakan orang di sekeliling.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q4" value="A" class="w-4 h-4 text-indigo-600"> Bunyi bising, orang bercakap, atau muzik radio yang kuat.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q4" value="K" class="w-4 h-4 text-indigo-600"> Kerusi yang tidak selesa atau terpaksa duduk diam terlalu lama.</label>
+                    </div>
+                </div>
+
+                <!-- Soalan 5 -->
+                <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+                    <p class="font-semibold text-lg mb-3">5. Sekiranya anda mendapat gajet atau permainan baru, bagaimana anda belajar menggunakannya?</p>
+                    <div class="grid gap-2">
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q5" value="V" class="w-4 h-4 text-indigo-600"> Membaca buku manual atau melihat rajah/video tutorial.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q5" value="A" class="w-4 h-4 text-indigo-600"> Mendengar penjelasan daripada rakan atau jurujual.</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q5" value="K" class="w-4 h-4 text-indigo-600"> Terus tekan butang dan mencubanya sendiri secara *try-and-error*.</label>
+                    </div>
+                </div>
+
+                <!-- Soalan 6 -->
+                <div class="p-5 bg-gray-50 rounded-xl border border-gray-200">
+                    <p class="font-semibold text-lg mb-3">6. Apabila menceritakan sesuatu perkara kepada kawan, anda biasanya banyak menggunakan:</p>
+                    <div class="grid gap-2">
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q6" value="V" class="w-4 h-4 text-indigo-600"> Perkataan berasaskan visual seperti "Lihat ini...", "Nampak tak...".</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q6" value="A" class="w-4 h-4 text-indigo-600"> Perkataan berasaskan pendengaran seperti "Dengar ini...", "Bunyinya macam...".</label>
+                        <label class="flex items-center gap-3 p-3 bg-white rounded-lg border hover:bg-indigo-50 cursor-pointer"><input type="radio" name="q6" value="K" class="w-4 h-4 text-indigo-600"> Bahasa badan, gerakan tangan, atau perkataan aksi seperti "Saya rasa...".</label>
+                    </div>
+                </div>
+
+                <div class="text-center pt-4">
+                    <button onclick="kiraKeputusan()" class="bg-indigo-600 text-white font-bold px-8 py-3 rounded-lg shadow-md hover:bg-indigo-700 transition">Hantar Jawapan</button>
+                </div>
+            </div>
+
+            <!-- Kawasan Keputusan (Tersembunyi asalnya) -->
+            <div id="result-box" class="hidden max-w-3xl mx-auto mt-8 p-6 rounded-xl border text-center transition-all duration-500">
+                <h3 class="text-2xl font-bold mb-2">Keputusan Gaya Belajar Anda:</h3>
+                <p id="result-text" class="text-xl font-extrabold text-indigo-600 mb-4"></p>
+                <p class="text-gray-600 mb-4">Sila semak bahagian bawah untuk panduan strategi mengikut subjek bagi jenis kemahiran belajar anda!</p>
+                <button onclick="set semulaKuiz()" class="text-sm font-semibold text-gray-500 underline hover:text-gray-700">Ambil Semula Kuiz</button>
+            </div>
+        </section>
+
+        <!-- SECTION 2: STRATEGI KEMAHIRAN BELAJAR BERDASARKAN SUBJEK -->
+        <section id="strategi" class="scroll-mt-header space-y-8">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">📚 Strategi Kemahiran Belajar Mengikut Subjek</h2>
+                <p class="text-gray-600">Pilih tab gaya belajar dominan anda untuk melihat teknik belajar yang paling efektif bagi setiap mata pelajaran.</p>
+            </div>
+
+            <!-- Navigasi Tab Gaya Belajar -->
+            <div class="flex justify-center bg-gray-200 p-1.5 rounded-xl max-w-md mx-auto gap-1">
+                <button onclick="tukarTab('visual')" id="btn-visual" class="flex-1 py-2.5 px-4 font-bold rounded-lg text-sm transition text-white bg-indigo-600">👁️ Visual</button>
+                <button onclick="tukarTab('auditori')" id="btn-auditori" class="flex-1 py-2.5 px-4 font-bold rounded-lg text-sm transition text-gray-700 hover:bg-gray-300">👂 Auditori</button>
+                <button onclick="tukarTab('kinestetik')" id="btn-kinestetik" class="flex-1 py-2.5 px-4 font-bold rounded-lg text-sm transition text-gray-700 hover:bg-gray-300">🏃 Kinestetik</button>
+            </div>
+
+            <!-- KANDUNGAN TAB -->
+            <div id="tab-content-container" class="grid sm:grid-cols-2 gap-6 mt-8">
+                
+                <!-- Subjek 1: Matematik -->
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-2xl p-2 bg-red-100 text-red-600 rounded-lg font-bold">🧮</span>
+                            <h3 class="text-xl font-bold text-gray-900">Matematik</h3>
+                        </div>
+                        <p id="math-tips" class="text-gray-600 leading-relaxed">Loading tips...</p>
+                    </div>
+                </div>
+
+                <!-- Subjek 2: Bahasa Melayu & Inggeris -->
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-2xl p-2 bg-blue-100 text-blue-600 rounded-lg font-bold">🗣️</span>
+                            <h3 class="text-xl font-bold text-gray-900">Bahasa Melayu & Inggeris</h3>
+                        </div>
+                        <p id="lang-tips" class="text-gray-600 leading-relaxed">Loading tips...</p>
+                    </div>
+                </div>
+
+                <!-- Subjek 3: Geografi & Sejarah -->
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-2xl p-2 bg-green-100 text-green-600 rounded-lg font-bold">🗺️</span>
+                            <h3 class="text-xl font-bold text-gray-900">Geografi & Sejarah</h3>
+                        </div>
+                        <p id="geo-tips" class="text-gray-600 leading-relaxed">Loading tips...</p>
+                    </div>
+                </div>
+
+                <!-- Subjek 4: Sains -->
+                <div class="bg-white p-6 rounded-xl shadow border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="text-2xl p-2 bg-amber-100 text-amber-600 rounded-lg font-bold">🔬</span>
+                            <h3 class="text-xl font-bold text-gray-900">Sains</h3>
+                        </div>
+                        <p id="science-tips" class="text-gray-600 leading-relaxed">Loading tips...</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center mt-20 border-t border-gray-800">
+        <p class="text-sm">© 2026 BijakBelajar Portal Kemahiran Hidup & Akademik Murid.</p>
+    </footer>
+
+    <!-- LOGIK JAVASCRIPT UNTUK WEB INTERAKTIF -->
+    <script>
+        // Data Strategi Belajar
+        const dataStrategi = {
+            visual: {
+                math: "Gunakan <strong>kod warna</strong> yang berbeza untuk setiap baris pengiraan formula. Lakarkan gambar rajah atau bentuk geometri dengan jelas. Peta minda berformat carta aliran sangat membantu untuk memahami susunan operasi matematik.",
+                lang: "Bina <strong>kad imbasan bergambar (flashcards)</strong> untuk perkataan kosa kata atau 'idioms/peribahasa' yang baru. Sediakan nota menggunakan highlighter yang berwarna-warni bagi menandakan struktur tatabahasa (grammar).",
+                geo: "Gunakan peta topografi berwarna, plotkan garisan kronologi peristiwa <strong>(timeline) yang sarat dengan simbol visual</strong>, serta tonton video dokumentari grafik berkaitan bentuk muka bumi atau sejarah negara.",
+                science: "Pelajari formula dan anatomi makhluk hidup melalui <strong>infografik bergambar besar</strong>. Lukis semula kitaran proses sains (contoh: Kitaran Air atau Pembahagian Sel) menggunakan pen dakwat warna."
+            },
+            auditori: {
+                math: "Sebut atau <strong>terangkan jalan pengiraan dengan kuat</strong> kepada diri sendiri semasa membuat latihan. Cipta lagu ringkas atau rima untuk menghafal formula penting, dan tonton video penjelasan berbentuk kuliah/syarahan.",
+                lang: "Membaca karangan atau petikan teks dengan lantang. Sertai <strong>sesi perbincangan (study group)</strong>, lakukan pembentangan lisan, atau dengar audiobook untuk mengukuhkan penguasaan sebutan bahasa.",
+                geo: "Dengar <strong>podcast sejarah atau geografi</strong>. Apabila menghafal tarikh penting peristiwa sejarah, tukarkannya menjadi bentuk rentak irama yang boleh dinyanyikan atau disebut berulang kali.",
+                science: "Bincangkan penemuan atau keputusan eksperimen bersama rakan kelas. Rakam suara anda sendiri semasa membaca nota sains, kemudian <strong>dengar semula rakaman tersebut</strong> ketika waktu santai."
+            },
+            kinestetik: {
+                math: "Gunakan bahan fizikal konkrit seperti <strong>blok kayu atau token mainan</strong> untuk menggambarkan persamaan matematik. Selesaikan latihan pengiraan di atas papan putih yang besar secara berdiri dan bergerak aktif.",
+                lang: "Gunakan kaedah <strong>lakonan semula (role-play)</strong> bagi mempraktikkan skrip dialog bahasa. Gunting perkataan pada kertas, acak, dan susun semula perkataan tersebut menjadi ayat yang betul secara fizikal.",
+                geo: "Bina <strong>model bentuk muka bumi 3D</strong> menggunakan tanah liat (plasticine). Lakukan lawatan ke muzium, tapak bersejarah, atau kawasan hutan simpan untuk melihat sendiri apa yang dipelajari dalam buku teks.",
+                science: "Libatkan diri secara aktif dalam <strong>eksperimen makmal</strong>. Pegang sendiri radas sains, buat model struktur atom menggunakan bola pingpong atau lidi, serta gunakan isyarat tangan/gerakan untuk menghafal proses biologi."
+            }
+        };
+
+        // Fungsi Tukar Tab Strategi
+        function tukarTab(gaya) {
+            // Reset butang
+            ['visual', 'auditori', 'kinestetik'].forEach(g => {
+                const btn = document.getElementById(`btn-${g}`);
+                btn.className = "flex-1 py-2.5 px-4 font-bold rounded-lg text-sm transition text-gray-700 hover:bg-gray-300";
+            });
+
+            // Aktifkan butang terpilih
+            document.getElementById(`btn-${gaya}`).className = "flex-1 py-2.5 px-4 font-bold rounded-lg text-sm transition text-white bg-indigo-600";
+
+            // Kemaskini teks kandungan subjek
+            document.getElementById('math-tips').innerHTML = dataStrategi[gaya].math;
+            document.getElementById('lang-tips').innerHTML = dataStrategi[gaya].lang;
+            document.getElementById('geo-tips').innerHTML = dataStrategi[gaya].geo;
+            document.getElementById('science-tips').innerHTML = dataStrategi[gaya].science;
+        }
+
+        // Fungsi Pengiraan Kuiz Inventori
+        function kiraKeputusan() {
+            const soalan = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6'];
+            let skor = { V: 0, A: 0, K: 0 };
+            let semuaDijawab = true;
+
+            soalan.forEach(q => {
+                const terpilih = document.querySelector(`input[name="${q}"]:checked`);
+                if (terpilih) {
+                    skor[terpilih.value]++;
+                } else {
+                    semuaDijawab = false;
+                }
+            });
+
+            if (!semuaDijawab) {
+                alert("Sila jawab semua soalan inventori terlebih dahulu sebelum menekan butang hantar.");
+                return;
+            }
+
+            // Cari skor tertinggi
+            let gayaDominan = 'V';
+            if (skor.A > skor.V && skor.A > skor.K) gayaDominan = 'A';
+            if (skor.K > skor.V && skor.K > skor.A) gayaDominan = 'K';
+
+            // Papar Keputusan
+            const quizContainer = document.getElementById('quiz-container');
+            const resultBox = document.getElementById('result-box');
+            const resultText = document.getElementById('result-text');
+
+            quizContainer.classList.add('hidden');
+            resultBox.classList.remove('hidden');
+
+            let namaGaya = "";
+            let keyGaya = "";
+
+            if (gayaDominan === 'V') { namaGaya = "👁️ VISUAL (Belajar melalui penglihatan)"; keyGaya = "visual"; resultBox.className = "max-w-3xl mx-auto mt-8 p-6 rounded-xl border text-center bg-red-50 border-red-200"; }
+            else if (gayaDominan === 'A') { namaGaya = "👂 AUDITORI (Belajar melalui pendengaran)"; keyGaya = "auditori"; resultBox.className = "max-w-3xl mx-auto mt-8 p-6 rounded-xl border text-center bg-blue-50 border-blue-200"; }
+            else { namaGaya = "🏃 KINESTETIK (Belajar melalui pergerakan/sentuhan)"; keyGaya = "kinestetik"; resultBox.className = "max-w-3xl mx-auto mt-8 p-6 rounded-xl border text-center bg-amber-50 border-amber-200"; }
+
+            resultText.innerText = namaGaya;
+            
+            // Tukar tab strategi secara automatik mengikut keputusan murid
+            tukarTab(keyGaya);
+            
+            // Skrol automatik ke paparan keputusan
+            resultBox.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Fungsi Reset Kuiz
+        function semulaKuiz() {
+            const radioButtons = document.querySelectorAll('input[type="radio"]');
+            radioButtons.forEach(radio => radio.checked = false);
+
+            document.getElementById('quiz-container').classList.remove('hidden');
+            document.getElementById('result-box').classList.add('hidden');
+            document.getElementById('inventori').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Set paparan pertama kali (Default: Visual)
+        window.onload = function() {
+            tukarTab('visual');
+        };
+    </script>
+</body>
+</html>
